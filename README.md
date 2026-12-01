@@ -1,4 +1,4 @@
-# Generative AI (GenAI) Learning Roadmap 2025
+# Generative AI (GenAI) Learning Roadmap 2026
 
 ### A Complete Beginner-to-Advanced Learning Journey | Learn, Build, Research & Innovate
 
