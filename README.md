@@ -1,196 +1,199 @@
-#  100 Days Generative AI Roadmap (2025)
+# Generative AI (GenAI) Learning Roadmap 2025
 
-**IMPORTANT:** এই roadmap টা **PURE GENERATIVE AI**।
+### A Complete Beginner-to-Advanced Learning Journey | Learn, Build, Research & Innovate
 
-এখানে ধরে নেওয়া হচ্ছে যে **Python, ML, NLP, Deep Learning, Transformers এর বেসিক আগে থেকেই জানা আছে**।
+Welcome to my **Generative AI Learning Roadmap** repository!
 
+This repository is designed to provide a structured and practical learning path for anyone who wants to start their journey in Generative AI (GenAI), Large Language Models (LLMs), and AI-powered application development.
 
----
+As the instructor and mentor of this learning initiative, I aim to guide learners from fundamental concepts to advanced topics through structured lessons, practical examples, hands-on projects, and real-world applications.
 
-##  Roadmap Goal 
-
-এই 100 দিনের শেষে তুমি পারবে:
-
-* LLM কীভাবে কাজ করে সেটা **system-level এ বোঝা**
-* GPT / LLaMA / Mistral টাইপ মডেল **ব্যবহার + কাস্টমাইজ** করা
-* RAG-based knowledge system বানানো
-* LLM Fine-tune করা (LoRA / QLoRA)
-* Agentic AI system ডিজাইন করা
-* Production-ready GenAI app deploy করা
-
- **Target Role:** GenAI Engineer / LLM Engineer 
+The goal is not just to learn AI concepts but to develop the ability to build intelligent applications and understand how modern AI systems work.
 
 ---
 
-##  Assumed Knowledge 
+## About This Roadmap
 
-* Python programming
-* Machine Learning basics
-* NLP fundamentals
-* Deep Learning basics
-* Transformer architecture (basic idea)
+Generative AI is transforming how we interact with technology. From intelligent chatbots and AI agents to automated software development and multimodal systems, GenAI is creating new opportunities for developers, researchers, and engineers.
 
- এগুলো ছাড়া GenAI বোঝা যাবে না।
+This roadmap follows two major learning perspectives:
 
----
+1. **Builder's Perspective:** Understanding, training, fine-tuning, optimizing, and evaluating foundation models.
+2. **User's Perspective:** Using existing foundation models to build LLM applications, RAG systems, AI agents, and intelligent automation tools.
 
-##  100 Days PURE Generative AI Roadmap
+By combining both perspectives, learners can develop a comprehensive understanding of the modern GenAI ecosystem.
 
 ---
 
-## 🔹 Phase 1: LLM Foundations (Day 1–20)
+## Learning Roadmap
 
-**Day 1–3: Generative AI Landscape**
+### 01. Introduction to Generative AI
 
-* What is Generative AI (beyond hype)
-* LLM vs Diffusion vs Multimodal models
-* Closed-source vs Open-source LLMs
+- What is Artificial Intelligence?
+- Machine Learning (ML)
+- Deep Learning (DL)
+- Introduction to Generative AI
+- Generative AI vs Traditional AI
+- Foundation Models and Large Language Models
+- Real-world applications of GenAI
 
-**Day 4–7: LLM Architecture (High-Level)**
+### 02. Prerequisites
 
-* Decoder-only architecture (GPT-style)
-* Why transformers scale well
-* Parameters, tokens, context window
+- Python Programming
+- Mathematics and Statistics
+- Machine Learning Fundamentals
+- Deep Learning Fundamentals
+- Neural Networks
+- PyTorch / TensorFlow
 
-**Day 8–10: Tokenization & Embedding Systems**
+### 03. Transformer Architecture
 
-* BPE, SentencePiece (LLM view)
-* Embedding space geometry
-* Prompt + embedding interaction
+- Introduction to Transformers
+- Tokenization
+- Embeddings
+- Positional Encoding
+- Self-Attention Mechanism
+- Multi-Head Attention
+- Encoder and Decoder
+- Layer Normalization
+- BERT, GPT, and T5 Architectures
 
-**Day 11–15: How LLMs Are Trained**
+### 04. Foundation Models & LLM Development
 
-* Pretraining objective (Causal LM)
-* Data pipelines for LLMs
-* Scaling laws (data, model, compute)
+- Pre-training Fundamentals
+- Training Objectives
+- Large-Scale Language Model Training
+- Distributed Training
+- Quantization
+- Knowledge Distillation
+- Instruction Tuning
+- Fine-Tuning
+- RLHF (Reinforcement Learning from Human Feedback)
+- PEFT and LoRA
 
-**Day 16–20: Inference & Decoding Control**
+### 05. Building LLM Applications
 
-* Temperature, Top-k, Top-p
-* Hallucination: why it happens
-* Controlling output behavior
+- Working with OpenAI and Other LLM APIs
+- Open-Source LLMs
+- Hugging Face Ecosystem
+- Ollama and Local LLMs
+- Prompt Engineering
+- System Prompts
+- Few-Shot Learning
+- Structured Outputs
+- LangChain Fundamentals
 
----
+### 06. Retrieval-Augmented Generation (RAG)
 
-## 🔹 Phase 2: Prompt Engineering (Day 21–35)
+- Introduction to RAG
+- Document Loading and Processing
+- Text Chunking
+- Embeddings
+- Vector Databases
+- Semantic Search
+- Retrieval Strategies
+- Reranking
+- Advanced RAG
+- RAG Evaluation
 
-**Day 21–25: Prompt Design Basics**
+### 07. AI Agents & Agentic AI
 
-* Instruction prompting
-* System vs user prompt
-* Prompt templates
+- Introduction to AI Agents
+- Agent Architecture
+- Tool Calling
+- Function Calling
+- Memory Management
+- Planning and Reasoning
+- Multi-Agent Systems
+- LangGraph
+- Agentic Workflows
+- Autonomous AI Applications
 
-**Day 26–30: Advanced Prompting**
+### 08. LLMOps & Deployment
 
-* Chain-of-Thought (conceptual)
-* ReAct prompting
-* Self-reflection prompts
+- LLM Evaluation
+- Model Monitoring
+- Experiment Tracking
+- API Development with FastAPI
+- Streamlit Applications
+- Docker
+- Cloud Deployment
+- AWS Fundamentals
+- CI/CD for AI Applications
+- Production-Ready AI Systems
 
-**Day 31–35: Prompt Evaluation & Safety**
+### 09. Multimodal Generative AI
 
-* Prompt robustness
-* Guardrails
-* Prompt versioning & testing
-
----
-
-## 🔹 Phase 3: Retrieval-Augmented Generation (RAG) (Day 36–55)
-
-**Day 36–40: Vector Systems**
-
-* Embedding models
-* FAISS, ChromaDB, LanceDB
-* Similarity search at scale
-
-**Day 41–45: RAG System Design**
-
-* Chunking strategies
-* Retriever–Generator architecture
-* Context window optimization
-
-**Day 46–50: Advanced RAG**
-
-* Hybrid retrieval
-* Re-ranking
-* Context compression
-
-**Day 51–55: RAG Evaluation**
-
-* Faithfulness
-* Groundedness
-* Hallucination metrics
-
----
-
-## 🔹 Phase 4: Fine-tuning & Alignment (Day 56–70)
-
-**Day 56–60: Fine-tuning Methods**
-
-* Full fine-tuning (when needed)
-* PEFT: LoRA, QLoRA
-
-**Day 61–65: Instruction Fine-tuning**
-
-* Dataset creation
-* Prompt–response formatting
-
-**Day 66–70: Alignment Techniques**
-
-* RLHF (conceptual)
-* DPO (Direct Preference Optimization)
-
----
-
-## 🔹 Phase 5: Agentic Generative AI (Day 71–85)
-
-**Day 71–75: LLM Agents**
-
-* What is an agent?
-* Planner–Executor pattern
-
-**Day 76–80: Tool-Using LLMs**
-
-* Function calling
-* Code & API tools
-
-**Day 81–85: Multi-Agent Systems**
-
-* Memory-based agents
-* Self-reflection & correction
+- Vision-Language Models
+- Image Generation
+- Diffusion Models
+- Stable Diffusion
+- Speech Recognition
+- Text-to-Speech
+- Audio and Video Understanding
+- Multimodal LLM Applications
 
 ---
 
-## 🔹 Phase 6: Deployment & Production (Day 86–100)
+## Learning Approach
 
-**Day 86–90: GenAI Frameworks**
+This initiative follows a practical, project-oriented teaching approach.
 
-* LangChain vs LangGraph
-* LangServe, LangSmith
+- **Learn:** Understand concepts and theoretical foundations.
+- **Explore:** Study architectures, tools, models, and research papers.
+- **Implement:** Write code and experiment with real models.
+- **Build:** Develop practical GenAI applications.
+- **Deploy:** Make applications accessible to real users.
+- **Research:** Explore advanced techniques and emerging AI technologies.
 
-**Day 91–95: Deployment**
+## Expected Outcomes
 
-* FastAPI for LLM apps
-* Hugging Face Spaces
-* Cloud (AWS / Azure / GCP)
+By completing this roadmap, learners should be able to:
 
-**Day 96–100: Capstone Systems**
-
-* Enterprise GenAI assistant
-* Domain-specific LLM system
-* Research-grade GenAI pipeline
-
----
-
-##  Tech Stack (GenAI Focused)
-
-* Hugging Face Transformers
-* PyTorch
-* FAISS / ChromaDB
-* LangChain / LangGraph
-* OpenAI / Open-source LLMs
-* FastAPI
+- Understand modern Generative AI and LLM architectures.
+- Work with open-source and closed-source foundation models.
+- Develop LLM-powered applications.
+- Build document-based RAG systems.
+- Design and implement AI agents.
+- Fine-tune and evaluate language models.
+- Deploy AI applications into production environments.
+- Explore advanced research topics in Generative AI.
 
 ---
 
+## Instructor & Mentor
 
- Maintained by: **Sakhawat Hossen**
+**Sakhawat Hossen**
+
+AI/ML Researcher | Generative AI Enthusiast | AI Engineer
+
+My interests include:
+
+- Generative AI and Large Language Models
+- Natural Language Processing (NLP)
+- Deep Learning and Machine Learning
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI and Autonomous Systems
+- Multimodal AI
+
+I believe in learning by building, experimenting, and sharing knowledge.
+
+**LinkedIn:** [Sakhawat Hossen](https://linkedin.com/in/sakhawathossenofficial/)
+
+---
+
+## Repository Goals
+
+This repository will serve as a continuously evolving learning resource containing:
+
+- Learning materials and notes
+- Python implementations
+- Practical coding examples
+- Hands-on assignments
+- Mini-projects and major projects
+- Useful research papers and resources
+- GenAI tools and frameworks
+
+**Let's learn, build, and explore the future of Generative AI together!**
+
+⭐ If you find this roadmap useful, consider giving this repository a star.
